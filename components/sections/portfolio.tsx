@@ -40,6 +40,13 @@ const portfolioItems: PortfolioItem[] = [
     url: 'https://securitywall.co/',
   },
   {
+    title: 'Khan Global Consultants',
+    description: 'Immigration and visa consultancy website providing detailed service overviews and appointment booking features.',
+    image: '/project_images/kgc.png',
+    tech: ['Next.js', 'Tailwind', 'TypeScript'],
+    url: 'https://khanglobalconsultants.com/',
+  },
+  {
     title: 'EternalSec',
     description: 'Portfolio site for a cybersecurity firm. High-performance landing page with secure contact forms and service showcases.',
     image: '/project_images/eternalsec.png',
@@ -71,7 +78,7 @@ export default function Portfolio() {
       const getScrollAmount = () => {
         const scrollAmount = track.scrollWidth - track.parentElement!.clientWidth;
         // Adding extra width to ensure the last card is fully visible and not cut off
-        return scrollAmount + 40; 
+        return scrollAmount + 120; 
       };
 
       gsap.to(track, {
@@ -81,7 +88,7 @@ export default function Portfolio() {
           trigger: section,
           start: 'top top',
           // Increased animation window length for smoother scrolling with more cards
-          end: () => '+=' + track.scrollWidth,
+          end: () => '+=' + (track.scrollWidth * 1.2),
           pin: true,
           pinSpacing: true,
           scrub: 1,
